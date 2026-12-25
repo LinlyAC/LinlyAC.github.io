@@ -34,7 +34,10 @@ export interface LocaleMessages {
   };
   publications: {
     searchPlaceholder: string;
-    filters: string;
+    allYears: string;
+    allTypes: string;
+    typeLabels: Record<string, string>;
+    inChinese: (tier?: string) => string;
     year: string;
     type: string;
     noResults: string;
@@ -86,7 +89,10 @@ const en: LocaleMessages = {
   },
   publications: {
     searchPlaceholder: 'Search publications...',
-    filters: 'Filters',
+    allYears: 'All years',
+    allTypes: 'All types',
+    typeLabels: { journal: 'Journals', conference: 'Conferences', arXiv: 'arXiv' },
+    inChinese: tier => tier ? `(in Chinese, CCF ${tier})` : '(in Chinese)',
     year: 'Year',
     type: 'Type',
     noResults: 'No publications found matching your criteria.',
@@ -138,7 +144,10 @@ const zh: LocaleMessages = {
   },
   publications: {
     searchPlaceholder: '搜索论文...',
-    filters: '筛选',
+    allYears: '全部年份',
+    allTypes: '全部类型',
+    typeLabels: { journal: '期刊', conference: '会议', arXiv: 'arXiv' },
+    inChinese: tier => tier ? `（中文，CCF ${tier}）` : '（中文）',
     year: '年份',
     type: '类型',
     noResults: '没有找到符合条件的论文。',

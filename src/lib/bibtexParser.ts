@@ -53,6 +53,7 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
 
     // Determine type
     const type = typeMapping[entry.entryType.toLowerCase()] || 'journal';
+    const arxivId = tags.archivePrefix?.toLowerCase() === 'arxiv' ? tags.eprint : undefined;
 
     // Parse tags/keywords
     const keywords = tags.keywords?.split(',').map((k: string) => k.trim()) || [];
@@ -73,13 +74,14 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       year,
       month: monthMapping[tags.month?.toLowerCase()] ? String(month) : tags.month,
       type,
-      status: 'published',
+      status: type === 'preprint' ? 'preprint' : 'published',
       tags: keywords,
       keywords,
       researchArea: detectResearchArea(tags.title, keywords),
 
       // Optional fields
-      journal: cleanBibTeXString(tags.journal),
+      arxivId,
+      journal: cleanBibTeXString(tags.journal || (arxivId && 'arXiv')),
       conference: cleanBibTeXString(tags.booktitle),
       volume: tags.volume,
       issue: tags.number,
@@ -87,13 +89,15 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       doi: tags.doi,
       url: tags.url,
       code: tags.code,
+      language: tags.language,
+      ccfTier: tags.ccf_tier,
       abstract: cleanBibTeXString(tags.abstract),
       description: cleanBibTeXString(tags.description || tags.note),
       selected,
       preview,
 
       // Store original BibTeX (excluding custom fields)
-      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code']),
+      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'abstract', 'ccf_tier']),
     };
 
     // Clean up undefined fields

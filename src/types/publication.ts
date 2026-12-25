@@ -22,6 +22,8 @@ export interface Publication {
   titleNodes?: BibTeXInlineNode[];
   authors: Author[];
   abstract?: string;
+  language?: string;
+  ccfTier?: string;
   journal?: string;
   conference?: string;
   volume?: string;
@@ -68,6 +70,7 @@ export type PublicationType =
 
 export type PublicationStatus =
   | 'published'
+  | 'preprint'
   | 'accepted'
   | 'under-review'
   | 'submitted'

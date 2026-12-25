@@ -1,4 +1,3 @@
 type = "text"
 title = "Projects"
-description = "Projects I have received."
 source = "projects.md"

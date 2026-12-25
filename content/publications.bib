@@ -1,3 +1,16 @@
+@inproceedings{zhang2018exploring,
+  title={Exploring Multi-scale Deep Feature Fusion for Object Detection},
+  author={Zhang, Quan and Lai, Jianhuang* and Xie, Xiaohua and Zhu, Junyong},
+  booktitle={Chinese Conference on Pattern Recognition and Computer Vision},
+  series={Lecture Notes in Computer Science},
+  volume={11259},
+  pages={40--52},
+  year={2018},
+  doi={10.1007/978-3-030-03341-5_4},
+  preview = {20_NlENet_fig2.png},
+  abstract={The ability to extract the discriminative features remains a fundamental task of object detection, especially for small objects. Many mainstream object detection models, use the feature pyramids structure, a kind of fusion approaches, to predict objects of different scales. This traditional fusion strategy aims to merge different feature maps by linear operation, which does not allow the model to learn the complementary relationship between spatial information and semantic information. To address this problem, we develop a non-linear embedded network (NlENet) to achieve multi-scale fusion, which can learn the potential complementary relationship through end-to-end autonomous learning and get a more accurate performance. There are three main blocks in this proposed network, residual convolution unit (RCU), multi-resolution fusion and chained residual pooling. Due to the flexibility of the NlENet, we can embed it into many mainstream detection frameworks with few modification. We confirm that our fusion network can extract richer and more accurate features and achieve a better object detection performance on the COCO2017 dataset.}
+}
+
 @article{zhang2021learning,
   title={Learning modal-invariant angular metric by cyclic projection network for VIS-NIR person re-identification},
   author={Zhang, Quan and Lai, Jianhuang and Xie, Xiaohua},
@@ -6,7 +19,8 @@
   pages={8019--8033},
   year={2021},
   preview = {11_CPN_fig2.png},
-  doi = {10.1109/TIP.2021.3112035}
+  doi = {10.1109/TIP.2021.3112035},
+  abstract={Person re-identification across visible and near-infrared cameras (VIS-NIR Re-ID) has widespread applications. The challenge of this task lies in heterogeneous image matching. Existing methods attempt to learn discriminative features via complex feature extraction strategies. Nevertheless, the distributions of visible and near-infrared features are disparate caused by modal gap, which significantly affects feature metric and makes the performance of the existing models poor. To address this problem, we propose a novel approach from the perspective of metric learning. We conduct metric learning on a well-designed angular space. Geometrically, features are mapped from the original space to the hypersphere manifold, which eliminates the variations of feature norm and concentrates on the angle between the feature and the target category. Specifically, we propose a cyclic projection network (CPN) that transforms features into an angle-related space while identity information is preserved. Furthermore, we proposed three kinds of loss functions, AICAL, LAL and DAL, in angular space for angular metric learning. Multiple experiments on two existing public datasets, SYSU-MM01 and RegDB, show that performance of our method greatly exceeds the SOTA performance.}
 }
 
 @inproceedings{zhang2021multi,
@@ -17,6 +31,7 @@
   year={2021},
   preview = {12_GFF_fig2.png},
   doi = {10.1007/978-3-030-88010-1_35},
+  abstract={Using multi-modal data, such as VIS, IR and Depth, for face anti-spoofing (FAS) is a robust and effective method, because complementary information between different modalities can better against various attacks. However, multi-modal data is difficult to obtain in application scenarios due to high costs, which makes the model trained with multi-modal data unavailable in the testing stage. We define this phenomenon as train-test inconsistency problem, which is ignored by most existing methods. To this end, we propose a novel multi-modal face anti-spoofing framework (GFF), which adopt multi-modal data during training, and only use a single modality during testing to simulate multi-modal input. Specifically, GFF is a two-step framework. In the step I, we adopt the GAN model to fit the face images distribution of different modalities, and learn the transform strategies between different distributions, so as to realize the generation from a single real modality image to other modalities. In the step II, we select the real face images in one modality and the generated images in the other modalities according to actual needs to construct a simulation dataset, which is used for training face anti-spoofing model. The advantage of GFF is that it has achieved a good trade-off between data capture cost and model performance in the real application scenarios. The experimental results show that the method proposed in this paper can effectively overcome the train-test inconsistency problem. On the CASIA-SRUF CeFA dataset, the performance of GFF surpasses the existing single-modality-based methods, and surprisingly surpasses some multi-modality-based methods.}
 }
 
 @article{zhang2021seeing,
@@ -28,6 +43,7 @@
   year={2021},
   preview = {13_ALDER_fig2.png},
   doi = {10.1109/TIP.2021.3128330},
+  abstract={Learning discriminative and rich features is an important research task for person re-identification. Previous studies have attempted to capture global and local features at the same time and layer of the model in a non-interactive manner, which are called synchronous learning. However, synchronous learning leads to high similarity, and further defects in model performance. To this end, we propose asynchronous learning based on the human visual perception mechanism. Asynchronous learning emphasizes the time asynchrony and space asynchrony of feature learning and achieves mutual promotion and cyclical interaction for feature learning. Furthermore, we design a dynamic progressive refinement module to improve local features with the guidance of global features. The dynamic property allows this module to adaptively adjust the network parameters according to the input image, in both the training and testing stage. The progressive property narrows the semantic gap between the global and local features, which is due to the guidance of global features. Finally, we have conducted several experiments on four datasets, including Market1501, CUHK03, DukeMTMC-ReID, and MSMT17. The experimental results show that asynchronous learning can effectively improve feature discrimination and achieve strong performance.}
 }
 
 @inproceedings{zhang2022uncertainty,
@@ -40,6 +56,7 @@
   year={2022},
   preview = {08_SOT_fig2.png},
   doi = {10.1609/aaai.v36i3.20241},
+  abstract={Group re-identification (G-ReID) focuses on associating the group images containing the same persons under different cameras. The key challenge of G-ReID is that all the cases of the intra-group member and layout variations are hard to exhaust. To this end, we propose a novel uncertainty modeling, which treats each image as a distribution depending on the current member and layout, then digs out potential group features by random samplings. Based on potential and original group features, uncertainty modeling can learn better decision boundaries, which is implemented by two modules, member variation module (MVM) and layout variation module (LVM). Furthermore, we propose a novel second-order transformer framework (SOT), which is inspired by the fact that the position modeling in the transformer is coped with the G-ReID task. SOT is composed of the intra-member module and inter-member module. Specifically, the intra-member module extracts the first-order token for each member, and then the inter-member module learns a second-order token as a group feature by the above first-order tokens, which can be regarded as the token of tokens. A large number of experiments have been conducted on three available datasets, including CSG, DukeGroup and RoadGroup. The experimental results show that the proposed SOT outperforms all previous state-of-the-art methods.}
 }
 
 @inproceedings{zhang2022modeling,
@@ -51,6 +68,7 @@
   preview = {09_3DT_fig2.png},
   code = {https://github.com/LinlyAC/City1M-dataset},
   doi = {10.1109/CVPR52688.2022.00736},
+  abstract={Group re-identification (GReID) attempts to correctly associate groups with the same members under different cameras. The main challenge is how to resist the membership and layout variations. Existing works attempt to incorporate layout modeling on the basis of appearance features to achieve robust group representations. However, layout ambiguity is introduced because these methods only consider the 2D layout on the imaging plane. In this paper, we overcome the above limitations by 3D layout modeling. Specifically, we propose a novel 3D transformer (3DT) that reconstructs the relative 3D layout relationship among members, then applies sampling and quantification to preset a series of layout tokens along three dimensions, and selects the corresponding tokens as layout features for each member. Furthermore, we build a synthetic GReID dataset, City1M, including 1.84M images, 45K persons and 11.5K groups with 3D annotations to alleviate data shortages and poor annotations. To the best of our knowledge, 3DT is the first work to address GReID with 3D perspective, and the City1M is the currently largest dataset. Several experiments show the superiority of our 3DT and City1M. Our project has been released on https://github.com/LinlyAC/City1M-dataset.}
 }
 
 @inproceedings{wang2022learning,
@@ -61,6 +79,7 @@
   year={2022},
   preview = {10_BDFNet_fig2.png},
   doi = {10.1109/ICPR56361.2022.9956425},
+  abstract={Group re-identification (G-ReID) aims to identify the same group of persons across the disjoint cameras. The key challenge of G-ReID is the robust feature extraction against the potential group layout and membership varitions. However, previous works focus more on the appearance modeling and less on the importance of group layout. In this paper, we propose a bi-directional feature propagation framework, which propagates information between group layout and member appearance. In addition, we propose the spatial generation framework, which analyses the group image and generates new images with different group layouts to simulate various layouts in the real world. Moreover, we propose a network that learns latent layout representations and propagates the layout representations with the member appearance representations. The proposed network achieves SOTA performance on two widely used G-ReID datasets, i.e., 87.9\% mAP and 89.2\% Rank-1 on CSG, 92.7\% mAP and 90.1\% Rank-1 on RoadGroup.}
 }
 
 @article{zhang2023wavelet,
@@ -72,6 +91,37 @@
   year={2023},
   preview = {07_PST_fig1.png},
   doi = {10.1109/TIP.2023.3293770},
+  abstract={Surface-defect detection aims to accurately locate and classify defect areas in images via pixel-level annotations. Different from the objects in traditional image segmentation, defect areas comprise a small group of pixels with random shapes, characterized by uncommon textures and edges that are inconsistent with the normal surface patterns of industrial products. This task-specific knowledge is hardly considered in the current methods. Therefore, we propose a two-stage "promotion-suppression" transformer (PST) framework, which explicitly adopts the wavelet features to guide the network to focus on the detailed features in the images. Specifically, in the promotion stage, we propose the Haar augmentation module to improve the backbone's sensitivity to high-frequency details. However, the background noise is inevitably amplified as well because it also constitutes high-frequency information. Therefore, a quadratic feature-fusion module (QFFM) is proposed in the suppression stage, which exploits the two properties of noise: independence and attenuation. The QFFM analyzes the similarities and differences between noise and defect features to achieve noise suppression. Compared with the traditional linear-fusion approach, the QFFM is more sensitive to high-frequency details; thus, it can afford highly discriminative features. Extensive experiments are conducted on three datasets, namely DAGM, MT, and CRACK500, which demonstrate the superiority of the proposed PST framework.}
+}
+
+@inproceedings{wu2023tanet,
+  title={{TANet}: Adversarial Network via Tokens Transformer for Universal Domain Adaptation},
+  author={Wu, Hong and Feng, Zhanxiang* and Zhang, Quan and Wu, Jiang and Lai, Jianhuang},
+  booktitle={International Conference on Image and Graphics},
+  series={Lecture Notes in Computer Science},
+  volume={14355},
+  pages={180--191},
+  year={2023},
+  doi={10.1007/978-3-031-46305-1_15},
+  preview = {21_TANet_fig2.png},
+  abstract={Universal Domain Adaptation (UDA) aims to transfer knowledge between two datasets. The main challenge is to distinguish “unknown” classes that do not exist in the labeled source domain but exist in the unlabeled target domain. Some existing methods have poor feature representation capability and prediction diversity. Besides, they cannot clearly discover the common label set effectively and the label sets private to each domain. In this paper, we propose an algorithm named TANet, which extracts features by a Tokens Transformer and automatically learns the classification boundaries between different classes by training a one-vs-all classifier for each class and design batch nuclear-norm maximization loss to ensure the discriminativeness of the model and the diversity of classification. Moreover, by employing adversarial and non-adversarial domain discriminators in Tokens Transformer, TANet can distinguish the source and target data in the common label set. Finally, extensive experimental results show that TANet outperforms competitors and is robust.}
+}
+
+@article{zhang2023summary,
+  title={A summary on group re-identification},
+  author={Zhang, Quan and Lai, Jianhuang and Xie, Xiaohua and Chen, Hongxu},
+  journal={Journal of Image and Graphics},
+  year={2023},
+  month={may},
+  volume={28},
+  number={5},
+  pages={1225--1241},
+  doi={10.11834/jig.220697},
+  language={Chinese},
+  ccf_tier={T2},
+  keywords={小股人群重识别研究进展},
+  preview={25_GReID_fig2.jpg},
+  abstract={Pedestrians-oriented group re-identification (GReID) analysis is focused on non-overlapped and multi-viewed small groups. To extract stable and robust feature representations, the challenge issue of GReID is to model the temporal changes and intra-group pedestrians. Our summary is reviewed on the growth of GReID critically. First, we review its research domain in related to its basic concepts, technologies and datasets in relevance. To optimize the surveillance in public security, the GReID can monitor and prevent group-based crimes accurately like women and children-oriented kidnapping and trafficking. Due to pedestrians-targeted are severely occluded or even disappeared, it can leverage the appearance features of pedestrians’ partners as additional prior information for recognition. Specifically, GReID-based groups are composed of 2 to 8 members. First, the same group can be identified when the identified intersection-over-union(IoU) ratio of member is greater than 60\% in the two group images. Then, a variety of GReID algorithms are introduced and tested in detail. The existing works can be categorized from three perspectives: 1) data, 2) method, and 3) label. For data types, the existing methods can be segmented into: real image-based, synthetic images-based, and real video-based methods. The real images-based method is basically focused on the datasets collected from real surveillance scenarios, such as CUHK-SYSU Group (CSG), RoadGroup, iLIDS-MCTS, and etc. These datasets can be used to collect several group images from different camera views of different groups and provide the elements of location information and identification information of member. This supervision information can be used to design discriminative group feature representations. However, it is still more challenging to collect and label the real group datasets than the traditional pedestrian re-identification datasets because the consistent group identity is required to be judged between group images, including member variations and layout variations. The following datasets are proposed based on 3D synthetic images. This type of datasets can generate mass group images with high-quality labels efficiency and effectively. These methods can be used to improve the performances of the model in real datasets through massive synthetic data. The video-based datasets can provide several consecutive frames for each group from the surveillance videos. Researchers can extract the group features according to the potential patio-temporal or intra-group relationships. They can be mainly divided into: traditional methods and deep learning methods. The former one is to design group descriptors and extract group features derived of human experience. However, due to the high dependence on the prior knowledge of expertise, it is unable to describe and generalize all possible situations for group images. The model can construct the representations of group images automatically because the emerging deep learning based methods is beneficial for a large number of data samples, and the discrimination and robustness of the deep models have been significantly improved. Deep learning-based methods can be divided into 1) the feature learning-based, 2) metric learning based, and 3) generative adversarial network (GAN) based. The deep feature learning based methods aim to design a discriminative network structure or a discriminative feature learning strategy. The features-extracted can reflect the group identification of the input images accurately, and it can be robust enough to suppress occlusion, illumination, number and layout variations of intra-group members. Metric learning based methods can be focused on a similarity criterion evaluation between two groups of images. To get high similarity under the designed measurement criteria, even two group images from the same group class have great differences. To optimize small size of the dataset, GAN-based method attempts to expand the dataset scale of the GReID task by style transfer of samples from other related pedestrian re-identification datasets. For its label, the existing methods can be categorized into: supervised and unsupervised. Supervised learning based methods tend to be more competitive because the group labels or the member labels are participated in the entire training process. It often can learn the similarity only for the local area of the group images because labels are not be provided in the unsupervised learning, and cluster methods can be designed to extract the feature representations of the same group class. To sum up,1) the specific scenarios based GReID is required to be developed from the aspects of data collection and method design further; 2) GReID is still not interrelated to other related visual tasks mutually. Therefore, multiple tasks-collaborated are called to resolve more industry needs, and the implementation of the industry is required to be accelerated for the domain of academia and industry. Furthermore, the data privacy policy-relevant ethic issue needs to be utilized for virtual data and real data in the future.}
 }
 
 @article{zhang2024separable,
@@ -86,6 +136,7 @@
   selected = {true},
   code = {https://github.com/LinlyAC/CCGReID},
   doi = {10.1109/TPAMI.2024.3369483},
+  abstract={Group re-identification (GReID) aims to correctly associate group images belonging to the same group identity, which is a crucial task for video surveillance. Existing methods only model the member feature representations inside each image (regarded as spatial members), which leads to potential failures in long-term video surveillance due to cloth-changing behaviors. Therefore, we focus on a new task called cloth-changing group re-identification (CCGReID), which needs to consider group relationship modeling in GReID and robust group representation against cloth-changing members. In this paper, we propose the separable spatial-temporal residual graph (SSRG) for CCGReID. Unlike existing GReID methods, SSRG considers both spatial members inside each group image and temporal members among multiple group images with the same identity. Specifically, SSRG constructs full graphs for each group identity within the batched data, which will be completely and non-redundantly separated into the spatial member graph (SMG) and temporal member graph (TMG). SMG aims to extract group features from spatial members, and TMG improves the robustness of the cloth-changing members by feature propagation. The separability enables SSRG to be available in the inference rather than only assisting supervised training. The residual guarantees efficient SSRG learning for SMG and TMG. To expedite research in CCGReID, we develop two datasets, including GroupPRCC and GroupVC, based on the existing CCReID datasets. The experimental results show that SSRG achieves state-of-the-art performance, including the best accuracy and low degradation (only 2.15\% on GroupVC). Moreover, SSRG can be well generalized to the GReID task. As a weakly supervised method, SSRG surpasses the performance of some supervised methods and even approaches the best performance on the CSG dataset.}
 }
 
 @article{zhang2024uncertainty,
@@ -100,6 +151,7 @@
   selected = {true},
   code = {https://github.com/LinlyAC/UMSOT},
   doi = {10.1007/s11263-024-02013-x},
+  abstract={Group re-identification (GReID) aims to correctly associate images containing the same group members captured with non-overlapping camera networks, which has important applications in video surveillance. Unlike the person re-identification, the unique challenge of GReID lies in variations of group structure, including the number and layout of members. Current methods use certainty modeling, in which the specific group structure presented in each image is considered. However, certainty modeling can only describe finite group structures and shows poor generalization for unseen group structures, i.e., group variations that do not exist in the training set. In this paper, we propose a methodology called uncertainty modeling, which excavates near-infinite group structures from finite samples by simulating variations in both number and layout. Specifically, member uncertainty treats the number of intra-group members as a truncated Gaussian distribution instead of a fixed value and then simulates member variations by dynamic sampling. Layout uncertainty constructs random affine transformations about the positions of members to enlarge the fixed schemes in the training set. To implement the proposed methodology, we technically propose an Uncertainty-Modeling Second-Order Transformer (UMSOT) that extracts a first-order token for each member and further uses these tokens to learn a second-order token as a group feature. The UMSOT exploits the structural advantages of the transformer to explicitly extract layout features and efficiently integrate appearance and layout features, which are hardly achievable by current CNN- and GNN-based methods. Comprehensive experiments on four datasets (CSG, SYSUGroup, RoadGroup, and iLIDS-MCTS), fully demonstrate the superiority of the proposed method, which surprisingly outperforms the state-of-the-art method by 30.4\% in Rank1 on the CSG dataset. https://github.com/LinlyAC/UMSOT.}
 }
 
 @inproceedings{zhang2024view,
@@ -112,6 +164,7 @@
   selected = {true},
   code = {https://github.com/LinlyAC/VDT-AGPReID},
   doi = {10.1109/CVPR52733.2024.02077},
+  abstract={Existing person re-identification methods have achieved remarkable advances in appearance-based identity association across homogeneous cameras, such as ground-ground matching. However, as a more practical scenario, aerial-ground person re-identification (AGPReID) among heterogeneous cameras has received minimal attention. To alleviate the disruption of discriminative identity representation by dramatic view discrepancy as the most significant challenge in AGPReID, the view-decoupled transformer (VDT) is proposed as a simple yet effective framework. Two major components are designed in VDT to decouple view-related and view-unrelated features, namely hierarchical subtractive separation and orthogonal loss, where the former separates these two features inside the VDT, and the latter constrains these two to be independent. In addition, we contribute a large-scale AGPReID dataset called CARGO, consisting of five/eight aerial/ground cameras, 5,000 identities, and 108,563 images. Experiments on two datasets show that VDT is a feasible and effective solution for AGPReID, surpassing the previous method on mAP/Rank1 by up to 5.0\%/2.7\% on CARGO and 3.7\%/5.2\% on AG-ReID, keeping the same magnitude of computational complexity. Our project is available at https://github.com/LinlyAC/VDT-AGPReID.}
 }
 
 @inproceedings{chen2024unsupervised,
@@ -123,7 +176,8 @@
   pages={1054--1062},
   year={2024},
   preview = {05_ACPL_fig2.png},
-  doi = {10.1609/aaai.v38i2.27866}
+  doi = {10.1609/aaai.v38i2.27866},
+  abstract={Group re-identification (G-ReID) aims to correctly associate groups with the same members captured by different cameras. However, supervised approaches for this task often suffer from the high cost of cross-camera sample labeling. Unsupervised methods based on clustering can avoid sample labeling, but the problem of member variations often makes clustering unstable, leading to incorrect pseudo-labels. To address these challenges, we propose an adaptive clustering-driven progressive learning approach (ACPL), which consists of a group adaptive clustering (GAC) module and a global dynamic prototype update (GDPU) module. Specifically, GAC designs the quasi-distance between groups, thus fully capitalizing on both individual-level and holistic information within groups. In the case of great uncertainty in intra-group members, GAC effectively minimizes the impact of non-discriminative features and reduces the noise in the model's pseudo-labels. Additionally, our GDPU devises a dynamic weight to update the prototypes and effectively mine the hard samples with complex member variations, which improves the model's robustness. Extensive experiments conducted on four popular G-ReID datasets demonstrate that our method not only achieves state-of-the-art performance on unsupervised G-ReID but also performs comparably to several fully supervised approaches.}
 }
 
 @inproceedings{wang2024rotation,
@@ -135,6 +189,7 @@
   preview = {06_RET_fig2.png},
   description={Best Paper Candidate Award},
   doi = {10.1109/ICME57554.2024.10687588},
+  abstract={Aerial person re-identification (AReID) focuses on accurately matching target person images within a UAV camera network. Challenges arise due to the broad field of view and arbitrary movement of UAVs, leading to foreground target rotation and background style variation. Existing AReID methods have provided limited solutions for the former, while the latter remains largely unexplored. This paper propose a Rotation Exploration Vision Transformer (RoExViT) to tackle the aforementioned dual challenges. Specifically, we design Multiple Rotation Tokens (MRT) to explore diverse rotational representations at the feature level, addressing foreground target rotation. To handle background style variation, we propose Cross-Camera Similarity (CCS) loss to effectively minimize the view gap among different cameras. Furthermore, we propose Iteratively Adaptive Batch Construction (IABC) strategy to mitigate overfitting on small datasets. Extensive experiments show that our method outperforms the state-of-the-art methods on PRAI-1581 and UAV-Human while also exhibting outstanding performance on Market1501.}
 }
 
 @article{chen2025unsupervised,
@@ -145,7 +200,25 @@
   pages={111508},
   year={2025},
   preview = {01_SMH_fig2.png},
-  doi = {10.1016/j.patcog.2025.111508}
+  doi = {10.1016/j.patcog.2025.111508},
+  abstract={Group re-identification (G-ReID) aims to match group images of the same identity. Existing G-ReID methods perform well on ground-based datasets, but remain unexplored in aerial perspective. One reason is the significant human effort required for aerial associations and the inability of unsupervised methods to address low-quality aerial pedestrian detection and reduced feature visibility. To address these issues, we propose Strategic Member Harmonization. Strategic members are harmonized to complement potential information lost or destroyed due to low-quality detections or significant member variations, thus forming harmonization groups. Harmonization groups introduce a richer layer of the underlying information, mitigating clustering inaccuracies gradually. To address the lack of aerial G-ReID datasets, we construct a new aerial dataset with 10,168 group images and 653 different group identities. Our approach achieves state-of-the-art performance on our dataset and performs well on other ground-based datasets. Our dataset is available at https://github.com/chen1hx/UAV-Group.}
+}
+
+@article{bei2025implicit,
+  title={Implicit Decoder Alignment for Aerial-ground Person Re-identification},
+  author={Bei, Jun-Ren and Zhang, Quan* and Lai, Jian-Huang},
+  journal={Acta Automatica Sinica},
+  year={2025},
+  month={sep},
+  volume={51},
+  number={9},
+  pages={1988--2000},
+  doi={10.16383/j.aas.c240705},
+  language={Chinese},
+  ccf_tier={T1},
+  keywords={基于隐式解码对齐的空地行人重识别方法},
+  preview={26_IDA_fig2.jpg},
+  abstract={Aerial-ground person re-identification (AGPReID) refers to the accurate recognition and cross-camera association of the interest person within a surveillance camera network deployed across aerial and ground views. One of the unique challenges is overcoming the significant view differences between aerial and ground cameras, which interfere with discriminate feature learning of person identity. Existing methods are insufficient in modeling person features, as they fail to fully leverage cross-view feature alignment to enhance recognition and retrieval performance. To this end, the implicit decoder alignment is proposed for AGPReID with two main contributions: In terms of model design, we propose an implicit alignment framework based on a self-attention decoder. This framework leverages a set of learnable token features during the decoding stage to identify discriminative person parts and to extract and align local pedestrian features, enabling discriminative person representation learning. In terms of optimization objectives, we propose orthogonality and consistency loss functions. The former constrains token features to focus on diverse discriminative pedestrian parts, while the latter mitigates biased distributions in cross-view feature representations. Experiments were conducted on the largest publicly available cross-view re-identification dataset, CARGO, where the proposed method outperformed existing re-identification methods, achieving superior retrieval performance.}
 }
 
 @article{yang2026training,
@@ -156,6 +229,7 @@
   year={2026},
   preview = {14_PDE_fig1.png},
   doi = {10.1016/j.patcog.2026.113705},
+  abstract={Text-to-Image Person Re-identification (TI-ReID) aims to retrieve all images of a target individual from a gallery given a natural-language description, yet existing methods still rely on instance-level similarity from pretrained Vision–Language Models (VLMs), despite relevance being defined at the identity level. This instance–identity mismatch, together with the modality gap and large intra-identity appearance variations, makes cross-modal alignment fragile and leads to unstable rankings. We introduce a Prototype-Driven Enhancement (PDE) module that exploits identity-level structure in the image modality purely at inference: gallery features are clustered into identity prototypes, and the resulting Query–Prototype Similarity (QP-Similarity) is fused with conventional Query–Gallery Similarity (QG-Similarity) to refine retrieval scores. Building on this, a cascaded refinement scheme with adaptive prototype granularity yields a training-free, plug-and-play framework that can be seamlessly attached to VLM-based TI-ReID backbones without modifying their parameters or using additional data. Experiments on CUHK-PEDES, ICFG-PEDES, and RSTPReid show consistent improvements over strong baselines and establish new state-of-the-art performance on all three benchmarks.}
 }
 
 @article{suo2026rdpa,
@@ -166,16 +240,17 @@
   pages={132647},
   year={2026},
   doi = {10.1016/j.eswa.2026.132647},
+  abstract={Deep learning-based object recognition systems are widely used in the field of autonomous driving. The inherent vulnerability of deep learning renders these systems susceptible to adversarial attacks. However, existing physical adversarial attacks suffer from limitations such as insufficient concealment and poor environmental adaptability, and many of these attacks even fail specifically at night. To address these issues, this paper proposes a black-box Reflectivity Difference-based Physical Attack (RDPA) for nighttime scenarios. Leveraging the retroreflectivity of traffic sign materials, RDPA attaches a low-reflectivity mask to the traffic sign surface. During the daytime or when there is no direct light, the mask naturally blends with the sign. Under direct illumination of vehicle headlights at night, it creates a light-dark contrast, enabling targeted attacks. To optimize the mask shape for enhanced naturalness, this paper designs a modeling method based on connected circles to construct an irregular low-light area, thereby improving attack concealment. To verify the effectiveness of the proposed method, this paper constructs a dataset (SYSU-RTSD) of traffic signs under reflective conditions at night. Using public datasets such as LISA and GTSRB, the experimental results demonstrate that RDPA achieves superior performance in adversarial attacks on digital images. Physical experiments are carried out in low-light indoor environments and real outdoor road conditions, with average attack success rates reaching 85.25\% and 91.82\%, respectively.}
 }
 
 @inproceedings{wu2026beyond,
   title={Beyond Perceptual Shortcuts: Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning in Lightweight MLLMs},
   author={Wu, Jingze and Zhang, Quan* and Suo, Hongfei and Cai, Zeqiang and Chen, Hongbo},
   booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition},
-  selected = {true},
   year={2026},
   code = {https://github.com/falonss703/VideoThinker},
   preview = {16_Video_fig2.png},
+  abstract={Although reinforcement learning (RL) has significantly advanced reasoning capabilities in large multimodal language models (MLLMs), its efficacy remains limited for lightweight models essential for edge deployments. To address this issue, we leverage causal analysis and experiment to reveal the underlying phenomenon of perceptual bias, demonstrating that RL-based fine-tuning compels lightweight models to preferentially adopt perceptual shortcuts induced by data biases, rather than developing genuine reasoning abilities. Motivated by this insight, we propose VideoThinker, a causal-inspired framework that cultivates robust reasoning in lightweight models through a two-stage debiasing process. First, the Bias Aware Training stage forges a dedicated "bias model" to embody these shortcut behaviors. Then, the Causal Debiasing Policy Optimization (CDPO) algorithm fine-tunes the primary model, employing an innovative repulsive objective to actively push it away from the bias model’s flawed logic while simultaneously pulling it toward correct, generalizable solutions. Our model, VideoThinker-R1, establishes a new state-of-the-art in video reasoning efficiency. For same-scale comparison, requiring no Supervised Fine-Tuning (SFT) and using only 1\% of the training data for RL, it surpasses VideoRFT-3B with a 3.2\% average gain on widely-used benchmarks and a 7\% lead on VideoMME. For cross-scale comparison, it outperforms the larger Video-UTR-7B model on multiple benchmarks, including a 2.1\% gain on MVBench and a 3.8\% gain on TempCompass. Code is available at https://github.com/falonss703/VideoThinker.}
 }
 
 @inproceedings{zhang2026view,
@@ -186,6 +261,7 @@
   year={2026},
   code = {https://github.com/Cat-Zero/ViSA},
   preview = {17_ViSA_fig2.png},
+  abstract={Aerial-Ground Person Re-Identification (AGPReID) remains highly challenging due to drastic viewpoint variations between drones and fixed cameras. Existing methods typically follow a view-invariant paradigm, aligning shared features across views to achieve robustness. However, view-invariant inherently enforces part-level alignment, which ignores view-specific cues and discriminative identity information. To this end, this work proposes ViSA (View-aware Semantic Alignment), a view-aware framework that achieves cross-view semantic consistency containing an Expert-driven Token Generation Module (ETGM) and a Dual-branch Local Fusion Module (DLFM). Technically, the former constructs a set of view-aware experts to generate adaptive semantic queries that perceive viewpoint-specific patterns, while the latter leverages graph reasoning to extract and align local regions responsive to different experts. Extensive experiments on three AGPReID benchmarks including AG-ReID.v2, CARGO and LAGPeR demonstrate that ViSA consistently achieves superior performance, with a notable 10.06\% mAP improvement on the challenging CARGO cross-view protocol. The code is available at https://github.com/Cat-Zero/ViSA.}
 }
 
 @inproceedings{zhang2026hdl,
@@ -194,7 +270,8 @@
   booktitle={IEEE International Conference on Multimedia and Expo},
   year={2026},
   description={Spotlight Paper},
-  preview = {18_HDL_fig1.png}
+  preview = {18_HDL_fig1.png},
+  abstract={Recent progress in text-to-image person re-identification (TIReID) has been primarily driven by instance-aligned vision-language pre-training models. Despite their success, existing fine-tuning strategies suffer from an overlooked dilemma: the instance-centric nature of these models inherently conflicts with the identity-dominated TIReID task, where a person representation is simultaneously optimized for instance alignment and identity discrimination. In this work, we propose Hierarchical Decoupling Learning (HDL), a framework that explicitly resolves this conflict by decoupling feature learning across a two-level hierarchy. Specifically, HDL disentangles the optimization of instance alignment from identity discrimination by assigning them to distinct hierarchical levels. Consequently, HDL effectively promotes representation discriminability while maintaining robust cross-modal correspondence. Extensive experiments on CUHK-PEDES, ICFG-PEDES, and RSTPReid demonstrate that HDL achieves state-of-the-art performance.}
 }
 
 @article{liu2026rgb,
@@ -204,9 +281,63 @@
   pages={114753},
   year={2026},
   doi={10.1016/j.patcog.2026.114753},
-  preview = {19_SAOT_fig1.png}
+  preview = {19_SAOT_fig1.png},
+  abstract={RGB-Infrared Group Re-Identification (RGB-IR G-ReID) aims to re-identify groups of people across RGB and infrared cameras. This task faces a unique joint challenge: dynamic group variations and the significant modality gap, which together make individual features unreliable for traditional aggregation-based methods. In this paper, we propose a two-stage pipeline to address this unique joint challenge in RGB-IR G-ReID. First, we design a lightweight Modality-Aware Tuning Block (MATB) to alleviate the modality discrepancy by refining modality-shared features with learnable modality-specific representations. Second, we propose Structure-Aware Optimal Transport (SAOT) to address group variations by formulating the group matching problem within optimal transport, which simultaneously integrates both individual and pairwise structural information. Extensive experiments on three benchmark datasets demonstrate that our method consistently outperforms existing approaches while maintaining high inference efficiency.}
 }
 
+@article{weng2026survey,
+  title={Survey on memorization and forgetting mechanisms in diffusion models},
+  author={Weng, Zihui and Zhang, Quan and Xie, Xiaohua and Lai, Jianhuang},
+  journal={Journal of Image and Graphics},
+  year={2026},
+  month={oct},
+  volume={31},
+  number={10},
+  pages={3460--3481},
+  doi={10.11834/jig.260095},
+  language={Chinese},
+  ccf_tier={T2},
+  keywords={扩散模型中的记忆遗忘机制综述},
+  preview={27_DiffusionSurvey_fig1.jpg},
+  abstract={Diffusion models have rapidly become the dominant paradigm of generative visual models. However, the memorization-forgetting mechanisms inherent in these models make them unintentionally memorize sensitive information from training datasets, which further aggravates the privacy and copyright issues in the image domain. Although the memorization and forgetting mechanisms have been deeply studied in the field of language models, a systematic review on diffusion models, which are the core technology of visual generation tasks, is still lacking. Our survey aims to bridge this gap, and the existing works are reviewed from five aspects critically. First, we briefly introduce the theoretical modeling and architecture of diffusion models, including the formulations of denoising diffusion probabilistic models, score-based generative models, and flow matching, as well as the architectures of U-Net, DiT, and MMDiT. Such theoretical and architectural foundations not only support the strong generative capability of diffusion models but also provide the necessary preliminaries for understanding why and how memorization arises during the iterative denoising process. On this basis, the definitions of memorization in diffusion models are introduced from non-temporal and temporal perspectives. For non-temporal diffusion models, the memorization can be divided into global memorization and local memorization, where the former focuses on the global similarity between generated and training images, and the latter is concerned with the partial replication of sensitive components such as faces, signatures, and watermarks. For temporal diffusion models, the memorization can be further decomposed into content memorization and motion memorization, given that the leakage in video diffusion models is reflected not only in the static appearance of objects but also in the dynamic motion patterns across frames. Once the manifestations of memorization are formally defined, a natural follow-up question is what factors cause such memorization behaviors and how they can be theoretically interpreted. Accordingly, the understanding of memorization in diffusion models is then discussed from the perspectives of model factor, data factor, and theoretical view. The model factor is focused on the influence of over-parameterization and architectural components such as the cross-attention modules, while the data factor reveals that the long-tailed distribution and duplicated samples can significantly increase the memorization risk. The theoretical view is supported by the manifold memorization hypothesis and the geometry-adaptive harmonic representation, which explain why diffusion models tend to memorize specific samples from a geometric standpoint. Building upon these qualitative understandings, more quantitative tools are required for the practical assessment of memorization risks. To this end, the quantification methods of memorization are introduced from the perspectives of a model auditor and a malicious attacker. The auditor-based methods can be divided into proxy- and replication-based methods. The proxy-based methods are designed to approximate the memorization score by influence functions, gradient variance, and geometric proxies such as the Hessian curvature. The replication-based methods utilize pixel-, perceptual-, and semantic-level similarity metrics, such as structural similarity index measure(SSIM), learned perceptual image patch similarity(LPIPS), self-supervised copy detection (SSCD), and contrastive language-image pretraining(CLIP), to detect the duplication between generated images and training images. The attacker-based methods can be divided into membership inference and extraction attacks, which are designed to determine whether a sample is in the training dataset or to recover the original training samples directly. The threat models can be further categorized into white-, gray-, and black-box settings according to the attacker’s knowledge of the target model. Given that these quantification methods have empirically verified the severity of memorization-induced privacy leakage, how to effectively mitigate such risks becomes the next critical concern. Therefore, the memorization mitigation methods under a unified framework of machine unlearning are introduced, including 1) differential privacy, 2) prompt optimization, and 3) machine unlearning. The differential privacy-based methods are typically applied in the pre-training stage and can provide formal privacy guarantees through input perturbation, output perturbation, or gradient perturbation such as DP-SGD, but at the cost of generative utility. The prompt optimization-based methods intervene at the inference stage by perturbing the text embedding or attention scores to prevent the model from generating memorized content, which is lightweight but less rigorous. The machine unlearning-based methods can be focused on fine-tuning the model parameters to redirect the memorized concepts to null concepts, locating and editing the memorization-related neurons, or applying closed-form parameter editing to remove the influence of specific samples or concepts in a post-hoc manner. The three families of methods are complementary to one another in terms of intervention stage, computational overhead, and privacy guarantee, and their integration provides a more comprehensive perspective on memorization mitigation in diffusion models. In summary, although considerable progress has been made along the abovementioned five aspects, several critical challenges still remain to be addressed in future research. 1) The privacy data processing pipeline and benchmarks of diffusion models are required to be standardized further, given that the absence of unified datasets and evaluation protocols hampers fair comparison and reproducibility. 2) The memorization definitions and machine unlearning algorithms that are more compatible with the characteristics of diffusion models are required to be developed, considering that the existing methods are mostly inherited from classifiers or language models and cannot fully exploit the iterative and cross-modal nature of diffusion processes. 3) The memorization-forgetting mechanisms in novel learning scenarios such as test-time training, federated learning, and continual learning are required to be explored, and the deployment in vertical domains such as medical imaging and financial generation is required to be accelerated for the cooperation of academia and industry. Furthermore, the data privacy policy-relevant ethical issues need to be considered for the responsible deployment of diffusion models in the future.}
+}
 
+@article{zhang2026cyclic,
+  title={Cyclic-probe Transform Learner for Group Re-identification under Coarse-grained Labeling},
+  author={Zhang, Quan and Lai, Jianhuang* and Chen, Hongxu and Tang, Jianxiong and Xie, Xiaohua},
+  journal={IEEE Transactions on Image Processing},
+  selected = {true},
+  year={2026},
+  month={dec},
+  doi={10.1109/TIP.2026.3735164},
+  preview = {22_CTL_framework.png},
+  abstract={The goal of group re-identification (GReID) is to accurately identify group images containing the same members. Mainstream methods require both group and member identities, which are limited by expensive fine-grained annotations. Therefore, we tackle a more general scenario, named GReID under coarse-grained labeling which only relies on group identities. The key challenge is discriminative group representation learning under inadequate labeling. In this paper, we propose a cyclicprobe transform learner (CTL) including two-fold contributions. A cyclic-probe contrast is proposed for discriminative learning of member features to facilitate group representation through identity consistency. Accordingly, a dual decoder transformer is constructed to achieve the above probe via the cross-attention mechanism. For better optimization, a stochastic path update is designed within CTL to select the single gradient flow from dual paths. We also contribute a new GReID dataset, named GCLU, which contains 811 group IDs and 8,774 group boxes from completely real scenarios and groups. GCLU is nearly 27 times larger than previous datasets of its kind. Experiments show that CTL achieves state-of-the-art performance on several datasets, including GCLU, City1M, CSG, RoadGroup, and iLIDS, and even outperforms several methods based on fine-grained labeling. The project will be released to the public soon.}
+}
 
+@misc{zhang2026thinking,
+  title={Thinking Before Matching: A Reinforcement Reasoning Paradigm Towards General Person Re-Identification},
+  author={Zhang, Quan# and Wu, Jingze# and Wang, Jialong and Xie, Xiaohua and Lai, Jianhuang* and Chen, Hongbo},
+  year={2026},
+  month={apr},
+  eprint={2604.19218},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2604.19218},
+  doi={10.48550/arXiv.2604.19218},
+  preview = {23_ReID-R_fig2.png},
+  abstract={Learning identity-discriminative representations with multi-scene generality has become a critical objective in person re-identification (ReID). However, mainstream perception-driven paradigms tend to identify fitting from massive annotated data rather than identity-causal cues understanding, which presents a fragile representation against multiple disruptions. In this work, ReID-R is proposed as a novel reasoning-driven paradigm that achieves explicit identity understanding and reasoning by incorporating chain-of-thought into the ReID pipeline. Specifically, ReID-R consists of a two-stage contribution: (i) Discriminative reasoning warm-up, where a model is trained in a CoT label-free manner to acquire identity-aware feature understanding; and (ii) Efficient reinforcement learning, which proposes a non-trivial sampling to construct scene-generalizable data. On this basis, ReID-R leverages high-quality reward signals to guide the model toward focusing on ID-related cues, achieving accurate reasoning and correct responses. Extensive experiments on multiple ReID benchmarks demonstrate that ReID-R achieves competitive identity discrimination as superior methods using only 14.3K non-trivial data (20.9\% of the existing data scale). Furthermore, benefit from inherent reasoning, ReID-R can provide high-quality interpretation for results.}
+}
 
+@misc{liu2026decoupling,
+  title={Decoupling Endpoint and Semantic Transition Learning for Zero-Shot Composed Image Retrieval},
+  author={Liu, Mingyu and Huang, Sihan and Fan, Yijia and Yan, Yinlin and Zhang, Quan and Hu, Jian-Fang* and Lai, Jianhuang},
+  year={2026},
+  month={may},
+  eprint={2605.08389},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2605.08389},
+  doi={10.48550/arXiv.2605.08389},
+  preview = {24_DeCIR_fig2.png},
+  abstract={Zero-shot composed image retrieval (ZS-CIR) retrieves a target image from a reference image and a text modification without human-annotated CIR triplets. Projection-based ZS-CIR methods are attractive because they do not rely on LLMs at inference and remain lightweight, but they often underperform LLM-based approaches on complex semantic modifications. This gap reflects a semantic transition bottleneck in projection-based ZS-CIR: endpoint-level matching can let the edit text act as a target-side attribute cue rather than grounding it as a source-conditioned semantic transition. We further show that adding semantic transition supervision to the same text adapter creates an endpoint--transition conflict between endpoint alignment and semantic transition alignment. To address this conflict, DeCIR decouples endpoint and transition learning. It constructs paired forward/reverse edit tuples from image-caption pairs, trains separate low-rank text adapter branches for endpoint alignment and semantic transition alignment, and merges them with Low-Rank Directional Merge (LRDM) into one deployable adapter. Extensive experiments on CIRR, CIRCO, FashionIQ, and GeneCIS demonstrate that DeCIR consistently improves projection-based ZS-CIR without increasing inference complexity.}
+}

@@ -1,11 +1,11 @@
 [site]
 title = "Quan Zhang (张权) @ SYSU"
-description = "Quan Zhang is a postdoctoral fellow at Sun Yat-sen University, researching computer vision, object re-identification, virtual 3D data synthesis, and multimodal reasoning."
+description = "Quan Zhang is a Yat-sen Postdoctoral Fellow at Sun Yat-sen University. His research focuses on intelligent visual perception, reasoning in multimodal foundation models, and multi-agent collaboration."
 favicon = "/sysu-logo.svg"
 
 [author]
 name = "Quan Zhang"
-title = "Postdoctoral Fellow"
+title = "Yat-sen Postdoctoral Fellow"
 institution = "Sun Yat-Sen University"
 avatar = "/quanzhang.jpg"
 
