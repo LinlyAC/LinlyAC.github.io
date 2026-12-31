@@ -9,16 +9,19 @@ export interface NewsItem {
 }
 
 interface NewsProps {
+    id: string;
     items: NewsItem[];
     title?: string;
 }
 
-export default function News({ items, title }: NewsProps) {
+export default function News({ id, items, title }: NewsProps) {
     const messages = useMessages();
     const resolvedTitle = title || messages.home.news;
 
     return (
         <motion.section
+            id={id}
+            className="scroll-mt-24"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}

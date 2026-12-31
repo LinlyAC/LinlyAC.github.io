@@ -3,6 +3,11 @@ title = "Awards"
 description = "Honors and awards I have received."
 
 [[items]]
+title = "Outstanding Doctoral Dissertation Incentive Program"
+subtitle = "China Society of Image and Graphics (CSIG)"
+date = "2026"
+
+[[items]]
 title = "First Prize of XAIR Science and Technology Progress Award, Guangdong Province"
 subtitle = "Guangdong Association of Artificial Intelligence Industry"
 date = "2025"
